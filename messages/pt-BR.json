@@ -1,0 +1,130 @@
+{
+  "common": {
+    "storeName": "Loja",
+    "addToCart": "Adicionar ao carrinho",
+    "buyNow": "Comprar agora",
+    "viewCart": "Ver carrinho",
+    "checkout": "Finalizar compra",
+    "continueShopping": "Continuar comprando",
+    "loading": "Carregando...",
+    "save": "Salvar",
+    "cancel": "Cancelar",
+    "delete": "Remover",
+    "edit": "Editar",
+    "search": "Buscar",
+    "login": "Entrar",
+    "register": "Criar conta",
+    "logout": "Sair",
+    "account": "Minha conta",
+    "wishlist": "Lista de desejos",
+    "addedToWishlist": "Adicionado à lista de desejos",
+    "removedFromWishlist": "Removido da lista de desejos",
+    "error": "Erro",
+    "guestCheckout": "Continuar como convidado",
+    "inStock": "Em estoque",
+    "outOfStock": "Indisponível",
+    "categories": "Categorias",
+    "products": "Produtos",
+    "home": "Início"
+  },
+  "nav": {
+    "catalog": "Catálogo",
+    "cart": "Carrinho",
+    "admin": "Admin"
+  },
+  "home": {
+    "title": "Bem-vindo à nossa loja",
+    "subtitle": "Produtos selecionados com entrega para todo o Brasil.",
+    "featured": "Destaques"
+  },
+  "product": {
+    "details": "Detalhes do produto",
+    "price": "Preço",
+    "stock": "Estoque",
+    "addToWishlist": "Adicionar à lista de desejos",
+    "removeFromWishlist": "Remover da lista de desejos",
+    "moveToCart": "Mover para o carrinho"
+  },
+  "cart": {
+    "title": "Seu carrinho",
+    "empty": "Seu carrinho está vazio.",
+    "quantity": "Quantidade",
+    "subtotal": "Subtotal",
+    "summary": "Resumo"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "stepContact": "Contato e endereço",
+    "stepShipping": "Entrega",
+    "stepReview": "Revisão e pagamento",
+    "email": "E-mail",
+    "name": "Nome completo",
+    "phone": "Telefone",
+    "zipCode": "CEP",
+    "street": "Rua",
+    "number": "Número",
+    "complement": "Complemento",
+    "district": "Bairro",
+    "city": "Cidade",
+    "state": "Estado",
+    "shippingMethod": "Método de entrega",
+    "shippingCost": "Frete",
+    "total": "Total",
+    "payWithMercadoPago": "Pagar com Mercado Pago",
+    "guestHint": "Você pode finalizar sem criar conta."
+  },
+  "shipping": {
+    "pac": "PAC",
+    "sedex": "SEDEX",
+    "days": "{count} dias úteis",
+    "cheapest": "Mais econômico"
+  },
+  "auth": {
+    "loginTitle": "Entrar na sua conta",
+    "registerTitle": "Criar conta",
+    "password": "Senha",
+    "confirmPassword": "Confirmar senha",
+    "google": "Continuar com Google",
+    "noAccount": "Não tem conta?",
+    "hasAccount": "Já tem conta?",
+    "adminLogin": "Login administrativo"
+  },
+  "account": {
+    "title": "Minha conta",
+    "orders": "Meus pedidos",
+    "orderNumber": "Pedido",
+    "orderStatus": "Status",
+    "orderDate": "Data"
+  },
+  "order": {
+    "confirmation": "Pedido confirmado",
+    "thankYou": "Obrigado pela compra!",
+    "status": {
+      "PENDING_PAYMENT": "Aguardando pagamento",
+      "PAID": "Pago",
+      "SHIPPED": "Enviado",
+      "DELIVERED": "Entregue",
+      "CANCELLED": "Cancelado",
+      "REFUNDED": "Reembolsado"
+    }
+  },
+  "wishlist": {
+    "title": "Lista de desejos",
+    "empty": "Sua lista de desejos está vazia.",
+    "loginRequired": "Entre para salvar produtos na lista de desejos."
+  },
+  "admin": {
+    "dashboard": "Painel",
+    "products": "Produtos",
+    "categories": "Categorias",
+    "orders": "Pedidos",
+    "newProduct": "Novo produto",
+    "newCategory": "Nova categoria",
+    "lowStock": "Estoque baixo"
+  },
+  "errors": {
+    "generic": "Algo deu errado. Tente novamente.",
+    "invalidCredentials": "E-mail ou senha inválidos.",
+    "unauthorized": "Acesso não autorizado."
+  }
+}

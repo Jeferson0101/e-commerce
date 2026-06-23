@@ -1,0 +1,130 @@
+{
+  "common": {
+    "storeName": "Store",
+    "addToCart": "Add to cart",
+    "buyNow": "Buy now",
+    "viewCart": "View cart",
+    "checkout": "Checkout",
+    "continueShopping": "Continue shopping",
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Remove",
+    "edit": "Edit",
+    "search": "Search",
+    "login": "Sign in",
+    "register": "Create account",
+    "logout": "Sign out",
+    "account": "My account",
+    "wishlist": "Wishlist",
+    "addedToWishlist": "Added to wishlist",
+    "removedFromWishlist": "Removed from wishlist",
+    "error": "Error",
+    "guestCheckout": "Continue as guest",
+    "inStock": "In stock",
+    "outOfStock": "Out of stock",
+    "categories": "Categories",
+    "products": "Products",
+    "home": "Home"
+  },
+  "nav": {
+    "catalog": "Catalog",
+    "cart": "Cart",
+    "admin": "Admin"
+  },
+  "home": {
+    "title": "Welcome to our store",
+    "subtitle": "Curated products with shipping across Brazil.",
+    "featured": "Featured"
+  },
+  "product": {
+    "details": "Product details",
+    "price": "Price",
+    "stock": "Stock",
+    "addToWishlist": "Add to wishlist",
+    "removeFromWishlist": "Remove from wishlist",
+    "moveToCart": "Move to cart"
+  },
+  "cart": {
+    "title": "Your cart",
+    "empty": "Your cart is empty.",
+    "quantity": "Quantity",
+    "subtotal": "Subtotal",
+    "summary": "Summary"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "stepContact": "Contact and address",
+    "stepShipping": "Shipping",
+    "stepReview": "Review and payment",
+    "email": "Email",
+    "name": "Full name",
+    "phone": "Phone",
+    "zipCode": "ZIP code",
+    "street": "Street",
+    "number": "Number",
+    "complement": "Complement",
+    "district": "District",
+    "city": "City",
+    "state": "State",
+    "shippingMethod": "Shipping method",
+    "shippingCost": "Shipping",
+    "total": "Total",
+    "payWithMercadoPago": "Pay with Mercado Pago",
+    "guestHint": "You can checkout without creating an account."
+  },
+  "shipping": {
+    "pac": "PAC",
+    "sedex": "SEDEX",
+    "days": "{count} business days",
+    "cheapest": "Best value"
+  },
+  "auth": {
+    "loginTitle": "Sign in to your account",
+    "registerTitle": "Create account",
+    "password": "Password",
+    "confirmPassword": "Confirm password",
+    "google": "Continue with Google",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "adminLogin": "Admin login"
+  },
+  "account": {
+    "title": "My account",
+    "orders": "My orders",
+    "orderNumber": "Order",
+    "orderStatus": "Status",
+    "orderDate": "Date"
+  },
+  "order": {
+    "confirmation": "Order confirmed",
+    "thankYou": "Thank you for your purchase!",
+    "status": {
+      "PENDING_PAYMENT": "Pending payment",
+      "PAID": "Paid",
+      "SHIPPED": "Shipped",
+      "DELIVERED": "Delivered",
+      "CANCELLED": "Cancelled",
+      "REFUNDED": "Refunded"
+    }
+  },
+  "wishlist": {
+    "title": "Wishlist",
+    "empty": "Your wishlist is empty.",
+    "loginRequired": "Sign in to save products to your wishlist."
+  },
+  "admin": {
+    "dashboard": "Dashboard",
+    "products": "Products",
+    "categories": "Categories",
+    "orders": "Orders",
+    "newProduct": "New product",
+    "newCategory": "New category",
+    "lowStock": "Low stock"
+  },
+  "errors": {
+    "generic": "Something went wrong. Please try again.",
+    "invalidCredentials": "Invalid email or password.",
+    "unauthorized": "Unauthorized access."
+  }
+}
